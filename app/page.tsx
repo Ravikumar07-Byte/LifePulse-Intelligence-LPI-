@@ -365,8 +365,7 @@ export default function Home() {
             <p className="text-xs sm:text-sm text-primary font-semibold group  inline-block">
               Developed by{" "}
               <a
-                href="https://github.com/shakurt"
-                target="_blank"
+                href="https://github.com/Ravikumar07-Byte/LifePulse-Intelligence-LPI-"                target="_blank"
                 rel="noopener noreferrer"
                 className="gradient-text-animated cursor-pointer font-bold text-sm sm:text-base md:text-lg group-hover:scale-105 inline-block transition-transform duration-300 underline"
               >
